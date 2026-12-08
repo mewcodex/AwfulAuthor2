@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[sub_resource type="Shader" id="Shader_flavor_tip"]
+code = "shader_type canvas_item;
+
+void fragment() {
+    float luminance = dot(COLOR.rgb, vec3(0.2126, 0.7152, 0.0722));
+    float paper = mix(1.0, 0.61, smoothstep(0.18, 0.25, luminance));
+    // Keep the native texture's translucent edge from becoming a white fringe.
+    float surface = smoothstep(0.15, 0.92, COLOR.a);
+    COLOR.rgb = mix(COLOR.rgb, vec3(paper), surface);
+}
+"
+
+[resource]
+shader = SubResource("Shader_flavor_tip")

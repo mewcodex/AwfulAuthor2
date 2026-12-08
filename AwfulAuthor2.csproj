@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GameDir Condition="'$(GameDir)' == ''">$(STS2_GAME_DIR)</GameDir>
+    <GameData>$(GameDir)\data_sts2_windows_x86_64</GameData>
+    <RitsuLibDir Condition="'$(RitsuLibDir)' == ''">$(STS2_RITSULIB_DIR)</RitsuLibDir>
+    <RitsuLibDir Condition="'$(RitsuLibDir)' == ''">$(GameDir)\..\..\workshop\content\2868840\3747602295</RitsuLibDir>
+    <RitsuLibReferenceTarget>0.114.0</RitsuLibReferenceTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2" HintPath="$(GameData)\sts2.dll" Private="false" />
+    <Reference Include="GodotSharp" HintPath="$(GameData)\GodotSharp.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GameData)\0Harmony.dll" Private="false" />
+  </ItemGroup>
+  <Import Project="$(RitsuLibDir)\RitsuLib.References.props" />
+</Project>

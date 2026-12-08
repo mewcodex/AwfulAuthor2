@@ -1,0 +1,8 @@
+{
+  "AWFULAUTHOR2-MASTER_PIECE.title": "杰作",
+  "AWFULAUTHOR2-MASTER_PIECE.description": "当你每回合前[blue]2[/blue]次打出[gold]设计[/gold]牌时，获得[blue]3[/blue]点[gold]格挡[/gold]。如果是[gold]恶意设计[/gold]牌，再将其[gold]升级[/gold]。",
+  "AWFULAUTHOR2-MASTER_PIECE.flavor": "世不二出的杰作——至少本人是这么认为的。",
+  "AWFULAUTHOR2-PUZZLE.title": "拼图",
+  "AWFULAUTHOR2-PUZZLE.description": "当你[gold]消耗[/gold]牌时，根据牌的稀有度获得[gold]碎片[/gold]。\n稀有：[blue]3[/blue]，罕见：[blue]2[/blue]，其他：[blue]1[/blue]",
+  "AWFULAUTHOR2-PUZZLE.flavor": "一副未完成的拼图，没人知道它什么时候能被完成"
+}
